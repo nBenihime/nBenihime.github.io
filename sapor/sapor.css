@@ -1,0 +1,19 @@
+/* Sapor colors, the same as the app's theme. Loaded after ../style.css, so only Sapor's pages change. */
+:root {
+  --bg: #fffbf7;
+  --fg: #221a17;
+  --muted: #53433e;
+  --accent: #b84a27;
+  --card: #ffffff;
+  --line: #f4ddd6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171210;
+    --fg: #ede0db;
+    --muted: #d8c2bb;
+    --accent: #ffb59c;
+    --card: #241e1c;
+    --line: #53433e;
+  }
+}
