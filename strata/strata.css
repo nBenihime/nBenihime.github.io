@@ -1,0 +1,4 @@
+:root { --bg: #f7f8fc; --fg: #1a1a24; --muted: #565a74; --accent: #3f4694; --card: #ffffff; --line: #dcdfec; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f0f16; --fg: #e5e3ee; --muted: #a9a7ba; --accent: #c6bfff; --card: #191922; --line: #2f2e3c; }
+}
