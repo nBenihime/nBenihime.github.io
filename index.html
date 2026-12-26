@@ -6,10 +6,11 @@
   <title>nBenihime</title>
   <link rel="stylesheet" href="style.css">
   <style>
-    /* Each app's card wears its own color: Folium the site's green, Sapor terracotta. */
+    /* Each app's card wears its own color: Folium the site's green, Sapor terracotta, Strata indigo. */
     .app-card { border-left: 4px solid var(--accent); }
     .sapor-card { --accent: #b84a27; }
-    @media (prefers-color-scheme: dark) { .sapor-card { --accent: #ffb59c; } }
+    .strata-card { --accent: #3f4694; }
+    @media (prefers-color-scheme: dark) { .sapor-card { --accent: #ffb59c; } .strata-card { --accent: #c6bfff; } }
   </style>
 </head>
 <body>
@@ -35,6 +36,17 @@
         <h3 style="margin:0"><a href="sapor/">Sapor</a></h3>
         <p style="margin:4px 0 0">Suas receitas no bolso: importe, cozinhe passo a passo e monte a lista de compras.<br>
           <span class="muted">Your recipes in your pocket: import, cook step by step and build your shopping list.</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card app-card strata-card">
+    <div class="hero">
+      <img src="strata/icon.png" alt="Ícone do Strata">
+      <div>
+        <h3 style="margin:0"><a href="strata/">Strata</a></h3>
+        <p style="margin:4px 0 0">Salve, analise e restaure os seus apps em arquivos APK, sem internet.<br>
+          <span class="muted">Back up, inspect and restore your apps as APK files, fully offline.</span></p>
       </div>
     </div>
   </div>
